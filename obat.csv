@@ -1,0 +1,16 @@
+uniqueID,drugName,condition,review,rating,date,usefulCount
+1,Paracetamol,fever,"This medicine works very well for fever",8,2020-01-01,5
+2,Ibuprofen,headache,"Bad experience, pain did not go away",3,2020-02-01,2
+3,Aspirin,headache,"Average result, works sometimes",5,2020-03-01,1
+4,Amoxicillin,infection,"Excellent drug, cured infection quickly",9,2020-04-01,4
+5,Crocin,fever,"Not good, fever came again",4,2020-05-01,2
+6,Metformin,diabetes,"Very effective for sugar control",8,2020-06-01,6
+7,Insulin,diabetes,"Life saving drug, works perfectly",10,2020-07-01,7
+8,Cetirizine,allergy,"Good for allergy relief",7,2020-08-01,3
+9,Dolo,fever,"Waste of money, no effect",3,2020-09-01,1
+10,Orthovisc,arthritis,"Did not help, very disappointed",2,2020-10-01,1
+11,Azithromycin,infection,"Worked well for throat infection",8,2020-11-01,4
+12,Diclofenac,pain,"Pain reduced after using this medicine",7,2020-12-01,3
+13,Levocetirizine,allergy,"Good but causes sleepiness",6,2021-01-01,2
+14,VitaminC,weakness,"Helped improve energy levels",7,2021-02-01,3
+15,Omeprazole,acidity,"Very effective for acidity problem",9,2021-03-01,5
